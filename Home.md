@@ -21,7 +21,7 @@ Secondary: [Chris](https://github.com/csmoore)
 * Backup when Primary is away
 
 ##Issue Labels
-Issues get flagged with these to help us sort what's going on, where.
+Issues get flagged with these to help us sort what's going on, where things are at, and who is working on them.
 
 
 ###Bugs
