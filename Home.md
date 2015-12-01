@@ -15,7 +15,7 @@ Primary: [Matt](https://github.com/mfunk)
 * Merge Pull Requests
 * Creates Releases and Tags
 * Manages Milestones
-* Issue Management
+* Manages and Assigns Issues
 
 Secondary: [Chris](https://github.com/csmoore)
 * Backup when Primary is away
