@@ -3,7 +3,7 @@
 
 | Toolbox|ArcGIS Pro|ArcMap|Template Name|Template Link |
 |--- |--- |--- |--- |--- | 
-| Clearing Operations Tools|X|X|Clearing Operations|http://solutions.arcgis.com/defense/help/clearing-operations/ |
+| Clearing Operations Tools||X|Clearing Operations|http://solutions.arcgis.com/defense/help/clearing-operations/ |
 | Compound Map Tools||X|Compound Map|http://solutions.arcgis.com/defense/help/compound-map/ |
 | Geonames Tools|X|X|Geonames Locator|http://solutions.arcgis.com/defense/help/geonames-locator/ |
 | Incident Analysis Tools|X|X|Incident Analysis|http://solutions.arcgis.com/defense/help/incident-analysis/ |
