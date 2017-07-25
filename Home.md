@@ -1,6 +1,7 @@
-#Welcome to the solutions-geoprocessing-toolbox wiki!
+# Welcome to the solutions-geoprocessing-toolbox wiki!
 
-##Sections
+## Sections
+
 * [Repository Owners](#repository-owners)
 * [Issue Labels](#issue-labels)
   * [Bugs](#bugs)
@@ -9,7 +10,7 @@
   * [Team](#team)
 * [Milestones](#milestones)
 
-##Repository Owners:
+## Repository Owners:
 
 Primary: [Matt](https://github.com/mfunk)
 * Merge Pull Requests
@@ -20,11 +21,11 @@ Primary: [Matt](https://github.com/mfunk)
 Secondary: [Chris](https://github.com/csmoore)
 * Backup when Primary is away
 
-##Issue Labels
+## Issue Labels
+
 Issues get flagged with these to help us sort what's going on, where things are at, and who is working on them.
 
-
-###Bugs
+### Bugs
 
 When issues are logged they should be given a type. There may be more than one of these at a time, and they may change.
 
@@ -42,7 +43,7 @@ Label | Description
 **B - Won't Fix** | This is when we are not able to fix an issue. Not really a great place to be and it's rare, but it happens.
 
 
-###Status
+### Status
 
 These labels are a status label for where an issue is in our work process.
 
@@ -55,7 +56,7 @@ Label | Description
 **4 - Done** | YAY! The fix has been tested to work.
 
 
-###Priority
+### Priority
 
 These are for sorting how important it is to have an issue fixed. And, no, not everything is high priority.
 
@@ -66,7 +67,7 @@ Label | Description
 **priority - low** | Usually for enhancements, ideas, etc.
 
 
-###Team
+### Team
 
 These are for internal sorting of issues and which group they will go to in the Solutions division.
 
@@ -81,7 +82,7 @@ Label | Description
 **G - Utilities** | For [ArcGIS for Utilities](http://solutions.arcgis.com/utilities/)
 
 
-##Milestones
+## Milestones
 Our goal is to create releases at least every three months (March, June, September, December). Our milestones try to reflect a tentative schedule for releases and what issues will be fixed. We use three basic milestone 'bins' to organize and prioritize our work.
 
 Milestone | Description
