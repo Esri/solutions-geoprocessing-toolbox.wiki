@@ -6,7 +6,7 @@ These toolboxes and templates are currently supported in the repository.
 | Toolbox|ArcGIS Pro|ArcMap|Template Name|Template Link | Notes |
 |--- |--- |--- |--- |--- |--- |
 | Clearing Operations Tools||X|Clearing Operations|http://solutions.arcgis.com/defense/help/clearing-operations/ | |
-| Compound Map Tools||X|Compound Map|http://solutions.arcgis.com/defense/help/compound-map/ | |
+| Compound Map Tools `*`||X|Compound Map|http://solutions.arcgis.com/defense/help/compound-map/ | `*` TODO |
 | Geonames Tools|X|X|Geonames Locator|http://solutions.arcgis.com/defense/help/geonames-locator/ | |
 | Incident Analysis Tools|X|X|Incident Analysis|http://solutions.arcgis.com/defense/help/incident-analysis/ | |
 | Adjust Sample Data Dates Tools`*` |X|X|Incident Analysis`*`|http://solutions.arcgis.com/defense/help/incident-analysis/ |`*` Included with Incident Analysis |
