@@ -4,27 +4,28 @@
 
 #### Clearing Operations
 
-| Toolbox           | Tool|   | What does it do? | Model Tool | Script Tool |
-|-----------------------|-----------|---|     -           |---      |---             |
-|ClearingOperations.tbx |  | | | | |
-|                       | Canvas Area GRG  | |A Python geoprocessing script for creating gridded reference graphics  | No | Yes |
-| | Number Features | |A Python geoprocessing script for systematically numbering points | No | Yes|   
-| | Point Target GRG | |A Python geoprocessing script for creating targeted gridded reference graphics | No | Yes |   
-| | Utilities.py	    | |Utility module for Operational Graphics toolboxes | No | Yes |
+| Toolbox               | Tool             | What does it do?                                                               | Model Tool | Script Tool  |
+|-----------------------|------------------|--------------------------------------------------------------------------------|------------|--------------|
+|ClearingOperations.tbx |                  |                                                                                |            |              |
+|                       | Canvas Area GRG  | A Python geoprocessing script for creating gridded reference graphics          | No         | Yes          |
+|                       | Number Features  | A Python geoprocessing script for systematically numbering points              | No         | Yes          |   
+|                       | Point Target GRG | A Python geoprocessing script for creating targeted gridded reference graphics | No         | Yes          |   
 
-|  Test | ArcMap | ArcGIS Pro |   | Notes |
-|-------|--------|------------|---|-------|
-|       |        |            |   |   |
-|       |        |            |   |   |
-|       |        |            |   |   | |
-
+|  Tool           | Test         | ArcMap     | ArcGIS Pro |   | Notes |
+|-----------------|--------------|------------|------------|---|-------|
+|Canvas Area GRG  |              |            |            |   |       |
+|                 | Tests Needed |            |            |   |       |
+|Number Features  |              |            |            |   |       |
+|                 | Tests Needed |            |            |   |       |
+|Point Target GRG |              |            |            |   |       |
+|                 | Tests Needed |            |            |   |       | |
 
 
 #### Distance to Assets
 
 #### Geonames
 
-#### Inclident Analysis
+#### Incident Analysis
 
 #### Military Aspects of Terrain
 
