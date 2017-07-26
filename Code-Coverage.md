@@ -11,7 +11,7 @@
 
 <a name="ClearingOperations" />
 
-#### Clearing Operations
+### Clearing Operations
 
 | Toolbox               | Tool             | What does it do?                                                               | Model Tool | Script Tool  |
 |-----------------------|------------------|--------------------------------------------------------------------------------|------------|--------------|
@@ -31,24 +31,24 @@
 
 <a name="DistanceToAssets" />
 
-#### Distance to Assets
+### Distance to Assets
 
 <a name="Geonames" />
 
-#### Geonames
+### Geonames
 
 <a name="IncidentAnalysis" />
 
-#### Incident Analysis
+### Incident Analysis
 
 <a name="MilitaryAspectsOfTerrain" />
 
-#### Military Aspects of Terrain
+### Military Aspects of Terrain
 
 <a name="MilitaryAspectsOfWeather" />
 
-#### Military Aspects of Weather
+### Military Aspects of Weather
 
 <a name="SunPositionAnalysis" />
 
-#### Sun Position Analysis
+### Sun Position Analysis
