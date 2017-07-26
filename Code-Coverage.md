@@ -1,10 +1,10 @@
 # Geoprocessing toolboxes
 
-1. <a href="#Clearing Operations">Clearing Operations</a>
-1. <a href="#Distance to Assets">Distance to Assets</a>
+1. <a href="#ClearingOperations">Clearing Operations</a>
+1. <a href="#DistanceToAssets">Distance to Assets</a>
 1. <a href="#Geonames">Geonames</a>
 
-<a name="Clearing Operations" />
+<a name="ClearingOperations" />
 
 #### Clearing Operations
 
@@ -24,7 +24,7 @@
 |Point Target GRG |              |            |            |   |       |
 |                 | Tests Needed |            |            |   |       | |
 
-<a name="Distance to Assets" />
+<a name="DistanceToAssets" />
 
 #### Distance to Assets
 
