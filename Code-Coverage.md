@@ -3,6 +3,11 @@
 1. <a href="#ClearingOperations">Clearing Operations</a>
 1. <a href="#DistanceToAssets">Distance to Assets</a>
 1. <a href="#Geonames">Geonames</a>
+1. <a href="#IncidentAnalysis">Incident Analysis</a>
+1. <a href="#MilitaryAspectsOfTerrain">Military Aspects of Terrain</a>
+1. <a href="#MilitaryAspectsOfWeather">Military Aspects of Weather</a>
+1. <a href="#SunPositionAnalysis">Sun Position Analysis</a>
+
 
 <a name="ClearingOperations" />
 
@@ -32,18 +37,18 @@
 
 #### Geonames
 
-<a name="Clearing Operations" />
+<a name="IncidentAnalysis" />
 
 #### Incident Analysis
 
-<a name="Clearing Operations" />
+<a name="MilitaryAspectsOfTerrain" />
 
 #### Military Aspects of Terrain
 
-<a name="Clearing Operations" />
+<a name="MilitaryAspectsOfWeather" />
 
 #### Military Aspects of Weather
 
-<a name="Clearing Operations" />
+<a name="SunPositionAnalysis" />
 
 #### Sun Position Analysis
