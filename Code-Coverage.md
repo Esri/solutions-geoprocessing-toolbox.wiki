@@ -11,11 +11,11 @@
 |                       | Number Features  | A Python geoprocessing script for systematically numbering points              | No         | Yes          |   
 |                       | Point Target GRG | A Python geoprocessing script for creating targeted gridded reference graphics | No         | Yes          |   
 
-|  Tool           | Test         | ArcMap     | ArcGIS Pro |   | Notes |
-|-----------------|--------------|------------|------------|---|-------|
-|Canvas Area GRG  |              |            |            |   |       |
-|                 | Create GRG   | Needed     | Needed     |   | Link to GitHub issue here |
-|Number Features  |              |            |            |   |       |
+|  Tool           | Test         | ArcMap     | ArcGIS Pro | GitHub Issue | Notes |
+|-----------------|--------------|------------|------------|--------------|-------|
+|Canvas Area GRG  |              |            |            |              |       |
+|                 | Create GRG   | Needed     | Needed     | Link to GitHub issue here | Sample issue |
+|Number Features  |              |            |            |              |       |
 |                 | Tests Needed |            |            |   |       |
 |Point Target GRG |              |            |            |   |       |
 |                 | Tests Needed |            |            |   |       | |
