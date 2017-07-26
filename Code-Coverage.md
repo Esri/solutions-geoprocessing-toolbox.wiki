@@ -14,7 +14,7 @@
 |  Tool           | Test         | ArcMap     | ArcGIS Pro |   | Notes |
 |-----------------|--------------|------------|------------|---|-------|
 |Canvas Area GRG  |              |            |            |   |       |
-|                 | Tests Needed |            |            |   |       |
+|                 | Create GRG   | Needed     | Needed     |   | Link to GitHub issue here |
 |Number Features  |              |            |            |   |       |
 |                 | Tests Needed |            |            |   |       |
 |Point Target GRG |              |            |            |   |       |
