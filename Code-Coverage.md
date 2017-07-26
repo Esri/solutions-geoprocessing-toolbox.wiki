@@ -1,6 +1,4 @@
-# Code Coverage
-
-## Geoprocessing toolboxes
+### Geoprocessing toolboxes
 
 #### Clearing Operations
 
