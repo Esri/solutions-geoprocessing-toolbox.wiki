@@ -1,15 +1,15 @@
 # Geoprocessing toolboxes
 
-1. <a href="#ClearingOperations">Clearing Operations</a>
-1. <a href="#DistanceToAssets">Distance to Assets</a>
-1. <a href="#Geonames">Geonames</a>
-1. <a href="#IncidentAnalysis">Incident Analysis</a>
-1. <a href="#MilitaryAspectsOfTerrain">Military Aspects of Terrain</a>
-1. <a href="#MilitaryAspectsOfWeather">Military Aspects of Weather</a>
-1. <a href="#SunPositionAnalysis">Sun Position Analysis</a>
+1. <a href="#clearing-operations">Clearing Operations</a>
+1. <a href="#distance-to-assets">Distance to Assets</a>
+1. <a href="#geonames">Geonames</a>
+1. <a href="#incident-analysis">Incident Analysis</a>
+1. <a href="#military-aspects-of-terrain">Military Aspects of Terrain</a>
+1. <a href="#military-aspects-of-weather">Military Aspects of Weather</a>
+1. <a href="#sun-position-analysis">Sun Position Analysis</a>
 
 
-<a name="ClearingOperations" />
+<a name="clearing-operations" />
 
 ### Clearing Operations
 
@@ -29,26 +29,26 @@
 |Point Target GRG |              |            |            |   |       |
 |                 | Tests Needed |            |            |   |       | |
 
-<a name="DistanceToAssets" />
+<a name="distance-to-assets" />
 
 ### Distance to Assets
 
-<a name="Geonames" />
+<a name="geonames" />
 
 ### Geonames
 
-<a name="IncidentAnalysis" />
+<a name="incident-analysis" />
 
 ### Incident Analysis
 
-<a name="MilitaryAspectsOfTerrain" />
+<a name="military-aspects-of-terrain" />
 
 ### Military Aspects of Terrain
 
-<a name="MilitaryAspectsOfWeather" />
+<a name="military-aspects-of-weather" />
 
 ### Military Aspects of Weather
 
-<a name="SunPositionAnalysis" />
+<a name="sun-position-analysis" />
 
 ### Sun Position Analysis
