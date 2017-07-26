@@ -5,7 +5,7 @@
 #### Clearing Operations
 
 | Toolbox           | Tool|   | What does it do? | Model Tool | Script Tool |
-|-----------------------|-----------|---|                |---      |---             |
+|-----------------------|-----------|---|     -           |---      |---             |
 |ClearingOperations.tbx |  | | | | |
 |                       | Canvas Area GRG  | |A Python geoprocessing script for creating gridded reference graphics  | No | Yes |
 | | Number Features | |A Python geoprocessing script for systematically numbering points | No | Yes|   
