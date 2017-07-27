@@ -18,9 +18,9 @@
 | Toolbox               | Tool             | Tool Summary                                                               | Model Tool | Script Tool  |
 |-----------------------|------------------|--------------------------------------------------------------------------------|------------|--------------|
 |ClearingOperations.tbx |                  |                                                                                |            |              |
-|                       | Canvas Area GRG  | A Python geoprocessing script for creating gridded reference graphics          | No         | Yes          |
-|                       | Number Features  | A Python geoprocessing script for systematically numbering points              | No         | Yes          |   
-|                       | Point Target GRG | A Python geoprocessing script for creating targeted gridded reference graphics | No         | Yes          |   
+|                       | Canvas Area GRG  | Creates a Gridded Reference Graphic (GRG) over a specified area with a custom size. By default, the cells are labeled with a sequential alpha numeric scheme, starting in the lower left. The cells can also be labeled by a sequential alpha-alpha scheme or just numbers and the starting point can be specified as either the top left, bottom left, top right, or bottom right.          | No         | Yes          |
+|                       | Number Features  | This tool will number features within a point feature class spatially from left to right, top to bottom for a selected area. By default the tool will add numbers to a field in an existing feature class. If the extent of the Area to Number does not include all of the features in the target feature class, and if you do no specify a new output feature class, the features outside of the Area to Number will be deleted.              | No         | Yes          |   
+|                       | Point Target GRG | Creates a Gridded Reference Graphic (GRG) over a specified area with a custom size. The grid is centered on the selected point. The cells are labeled with sequential letters or numbers. | No         | Yes          |   
 
 |  Tool           | Test         | ArcMap     | ArcGIS Pro | GitHub Issue | Notes |
 |-----------------|--------------|------------|------------|--------------|-------|
