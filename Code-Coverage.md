@@ -46,12 +46,17 @@
 
 |  Tool           | Test         | ArcMap     | ArcGIS Pro | GitHub Issue | Notes |
 |-----------------|--------------|------------|------------|--------------|-------|
-|Canvas Area GRG  |              |            |            |              |       |
-|                 | Create GRG   | Needed     | Needed     | Link to GitHub issue here | Sample issue |
-|Number Features  |              |            |            |              |       |
-|                 | Tests Needed |            |            |   |       |
-|Point Target GRG |              |            |            |   |       |
-|                 | Tests Needed |            |            |   |       | |
+|Geocode Assets and Bases |              |            |            |              |       |
+|                 | TBD   |    |     | [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/528) |  |
+|Copy Geocoded Locations |              |            |            |              |       |
+|                 | TBD |            |            |  [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/528) |       |
+|Route from Assets to Bases Local Network |              |            |            |   |       |
+|                 | TBD |            |            | [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/528)  |       |
+|Route from Assets to Bases ArcGIS Online |              |            |            |   |       |
+|                 | TBD |            |            |  [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/528) |       |
+|Summarize Results |              |            |            |   |       |
+|                 | TBD |            |            |  [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/528) |       | |
+
 
 <a name="geonames" />
 
