@@ -57,10 +57,22 @@
 |Summarize Results |              |            |            |   |       |
 |                 | TBD |            |            |  [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/528) |       | |
 
-
 <a name="geonames" />
 
 ### Geonames
+
+| Toolbox               | Tool             |Tool Summary                                                               | Model Tool | Script Tool  |
+|-----------------------|------------------|--------------------------------------------------------------------------------|------------|--------------|
+|Geonames Tools.tbx |                  |                                                                                |            |              |
+|                       | Create Geonames Gazetteer Locator  | Creates a gazetteer style locator from a geonames point feature class.          | No        | Yes         |
+|                       | Load Geonames Files  | Loads a National Geospatial-Intelligence Agency (NGA) Geonames text file into a geodatabase point feature class suitable for creating a gazetteer locator with the Create Geonames Gazetteer Locator tool.              | No        | Yes          |   |
+
+|  Tool           | Test         | ArcMap     | ArcGIS Pro | GitHub Issue | Notes |
+|-----------------|--------------|------------|------------|--------------|-------|
+|Create Geonames Gazetteer Locator |              |            |            |              |       |
+|                 | TBD   |    |     | [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/532) |  |
+|Load Geonames Files |              |            |            |              |       |
+|                 | TBD |            |            |  [#528](https://github.com/Esri/solutions-geoprocessing-toolbox/issues/532) |       | |
 
 <a name="incident-analysis" />
 
