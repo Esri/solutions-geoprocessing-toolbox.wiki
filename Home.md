@@ -10,15 +10,12 @@
   * [Team](#team)
 * [Milestones](#milestones)
 
-## Repository Owners:
+## Repository POCs:
 
 Primary: [Matt](https://github.com/mfunk)
-* Merge Pull Requests
 * Creates Releases and Tags
-* Manages Milestones
-* Manages and Assigns Issues
 
-Secondary: [Chris](https://github.com/csmoore)
+Secondary: [Lyle](https://github.com/topowright)
 * Backup when Primary is away
 
 ## Issue Labels
